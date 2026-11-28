@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "guncelleme": "2026-11-14",
+  "guncelleme": "2026-11-28",
   "gruplar": [
     {
       "ad": "Sınavlara hazırlık",
@@ -162,8 +162,8 @@
       "uygulamalar": [
         {
           "paket": "com.ecsoft.tabataiq",
-          "ad": "Tabata IQ",
-          "alt": "Antrenman Zamanlayıcısı",
+          "ad": "Antrenman Zamanlayıcı: Tabata",
+          "alt": "Tabata, HIIT, EMOM",
           "simge": "tabataiq.webp",
           "aciklama": "Türkçe sesli Tabata, HIIT, boks, EMOM ve AMRAP zamanlayıcısı. Dev sayaçla telefona bakmadan çalış."
         },
