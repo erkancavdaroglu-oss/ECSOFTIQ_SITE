@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "guncelleme": "2026-11-28",
+  "guncelleme": "2026-12-01",
   "gruplar": [
     {
       "ad": "Sınavlara hazırlık",
@@ -32,6 +32,34 @@
           "alt": "İş Güvenliği Sınavı",
           "simge": "isgiq.webp",
           "aciklama": "İş güvenliği uzmanlığı sınavına hazırlık: 5.000 açıklamalı soru, 50 soru / 75 dakikalık gerçek sınav düzeni, sesli ders anlatımı ve 183 bilgi kartı."
+        },
+        {
+          "paket": "com.ecsoft.oggiq",
+          "ad": "ÖGG IQ",
+          "alt": "Özel Güvenlik Sınavı 2027",
+          "simge": "oggiq.webp",
+          "aciklama": "Özel güvenlik görevlisi sınavına hazırlık: 1.000 açıklamalı soru, 14 ders, silahlı (125 soru / 150 dk) ve silahsız (100 soru / 120 dk) deneme."
+        },
+        {
+          "paket": "com.ecsoft.tusiq",
+          "ad": "TUS IQ",
+          "alt": "TUS 2027 Sınavı Hazırlık",
+          "simge": "tusiq.webp",
+          "aciklama": "Tıpta Uzmanlık Sınavı'na hazırlık: 11 derste 2.850 açıklamalı soru, 400 görselli soru ve 100 soru / 135 dakikalık TUS denemesi."
+        },
+        {
+          "paket": "com.ecsoft.segemiq",
+          "ad": "SEGEM IQ",
+          "alt": "SEGEM TPYS Sigorta Sınavı 2027",
+          "simge": "segemiq.webp",
+          "aciklama": "Sigorta acenteleri teknik personel sınavına hazırlık: 7 derste 3.879 açıklamalı soru, 50 soru / 60 dakikalık deneme ve 60 puan barajı."
+        },
+        {
+          "paket": "com.ecsoft.sgsiq",
+          "ad": "SGS IQ",
+          "alt": "SMMM Staja Giriş Sınavı",
+          "simge": "sgsiq.webp",
+          "aciklama": "SMMM Staja Giriş Sınavı'na hazırlık: 16 derste 6.246 açıklamalı soru, 130 soru / 165 dakikalık deneme ve bölüm ağırlıklı puan."
         },
         {
           "paket": "com.ecsoft.lgsiq",
@@ -184,7 +212,7 @@
       ]
     },
     {
-      "ad": "İş ve muhasebe",
+      "ad": "İş, muhasebe ve sürdürülebilirlik",
       "uygulamalar": [
         {
           "paket": "com.ecsoft.bilancodenetim",
@@ -192,6 +220,20 @@
           "alt": "Mizan Kontrol",
           "simge": "bilancodenetim.webp",
           "aciklama": "Mizanı yükle: Tekdüzen Hesap Planı'na göre hata tespiti, düzeltme fişi önerisi, kredi danışmanı ve ret riskleri."
+        },
+        {
+          "paket": "com.ecsoft.karboniq",
+          "ad": "KarbonIQ",
+          "alt": "Karbon Ayak İzi",
+          "simge": "karboniq.webp",
+          "aciklama": "ISO 14064-1 ve GHG Protokolü yapısında kurumsal karbon ayak izi; Excel hesap defteri, Word envanter raporu ve bireysel hesaplayıcı."
+        },
+        {
+          "paket": "com.ecsoft.aquaiq",
+          "ad": "AquaIQ",
+          "alt": "Su Ayak İzi",
+          "simge": "aquaiq.webp",
+          "aciklama": "ISO 14046 ve WFN yöntemiyle mavi, yeşil ve gri su ayak izi; su dengesi, Excel hesap defteri, Word raporu ve bireysel hesaplayıcı."
         }
       ]
     }
