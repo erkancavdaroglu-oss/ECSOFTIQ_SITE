@@ -2,6 +2,19 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
+<script>
+/* Meta reklamından gelenleri (utm_source=meta) doğrudan Google Play'e geçirir; diğer ziyaretçiler sayfayı normal görür */
+(function(){
+  try{
+    var p=new URLSearchParams(location.search);
+    if(p.get('utm_source')!=='meta')return;
+    var ok=/^[A-Za-z0-9_.\-]{1,40}$/;
+    function al(ad,vars){var v=p.get(ad);return v&&ok.test(v)?v:vars}
+    var ref='utm_source=meta&utm_medium='+al('utm_medium','reklam')+'&utm_campaign='+al('utm_campaign','spl_film50');
+    location.replace('https://play.google.com/store/apps/details?id=com.ecsoft.spliq&referrer='+encodeURIComponent(ref));
+  }catch(e){}
+})();
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SPL IQ: 12.028 açıklamalı soruyla SPL lisanslama sınavlarına hazırlık</title>
 <meta name="description" content="Dokuz SPL lisansı, 23 ders ve 12.028 açıklamalı soru tek uygulamada. Koçluk sistemi, sesli dersler, sözlük ve gerçek sınav düzeni. İlk 10 dakika ücretsiz, Google Play'de.">
