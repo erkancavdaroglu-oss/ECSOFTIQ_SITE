@@ -1,9 +1,0 @@
-<!doctype html><meta charset="utf-8"><title>Aktarım</title><meta name="robots" content="noindex">
-<p id="d">Aktarılıyor…</p>
-<script>
-// Geçici: Instagram paylaşımı için dosyaları açan pencereye (instagram.com) aktarır
-(async()=>{const q=new URLSearchParams(location.search);const ad=(q.get('f')||'').split(',').filter(x=>/^[a-z0-9_.\-]+$/i.test(x));
-const out=[];for(const n of ad){const r=await fetch(n,{cache:'no-store'});out.push({name:n,type:r.headers.get('content-type')||'',buf:await r.arrayBuffer()});}
-if(window.opener){window.opener.postMessage({aktar:out},'https://www.instagram.com');document.getElementById('d').textContent='Tamam ('+out.length+')';setTimeout(()=>window.close(),1500);}
-else document.getElementById('d').textContent='Açan pencere yok';})();
-</script>
