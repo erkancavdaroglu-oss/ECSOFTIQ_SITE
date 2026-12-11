@@ -29,9 +29,3 @@
 /eksperiq/veri/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
-
-# Geçici: Meta reklam yüklemesi için video aktarımı (yükleme bitince klasör silinir)
-/yukleme-meta/*
-  Access-Control-Allow-Origin: https://business.facebook.com
-  Cache-Control: no-store
-  X-Robots-Tag: noindex
