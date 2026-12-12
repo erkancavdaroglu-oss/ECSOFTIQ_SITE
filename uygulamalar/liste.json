@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "guncelleme": "2026-12-01",
+  "guncelleme": "2026-12-13",
   "gruplar": [
     {
       "ad": "Sınavlara hazırlık",
@@ -60,6 +60,27 @@
           "alt": "SMMM Staja Giriş Sınavı",
           "simge": "sgsiq.webp",
           "aciklama": "SMMM Staja Giriş Sınavı'na hazırlık: 16 derste 6.246 açıklamalı soru, 130 soru / 165 dakikalık deneme ve bölüm ağırlıklı puan."
+        },
+        {
+          "paket": "com.ecsoft.dgsiq",
+          "ad": "DGS IQ",
+          "alt": "DGS 2027 Sınava Hazırlık",
+          "simge": "dgsiq.webp",
+          "aciklama": "Dikey Geçiş Sınavı'na hazırlık: sayısal ve sözelde zor, açıklamalı özgün sorular ve 100 soru / 135 dakikalık DGS denemesi."
+        },
+        {
+          "paket": "com.ecsoft.alesiq",
+          "ad": "ALES IQ",
+          "alt": "ALES 2027 Sınava Hazırlık",
+          "simge": "alesiq.webp",
+          "aciklama": "ALES'e hazırlık: sayısal ve sözel testlerde zor, açıklamalı özgün sorular ve 100 soru / 150 dakikalık ALES denemesi."
+        },
+        {
+          "paket": "com.ecsoft.sgkgys",
+          "ad": "SGK IQ",
+          "alt": "SGK Görevde Yükselme 2027",
+          "simge": "sgkiq.webp",
+          "aciklama": "SGK şef ve memur görevde yükselme sınavına hazırlık: 20 derste açıklamalı özgün sorular ve 100 soru / 135 dakikalık denemeler."
         },
         {
           "paket": "com.ecsoft.lgsiq",
