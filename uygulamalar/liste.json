@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncelleme": "2026-12-14",
+ "guncelleme": "2026-12-17",
  "gruplar": [
   {
    "ad": "Sınavlara hazırlık",
@@ -210,6 +210,20 @@
      "alt": "Ezan Vakti ve Kıble",
      "simge": "vakit.webp",
      "aciklama": "81 il ve 869 ilçe için Diyanet namaz vakitleri, ezan, kıble pusulası, imsakiye ve zikirmatik. İnternetsiz çalışır."
+    },
+    {
+     "paket": "com.ecsoft.pageiq",
+     "ad": "PageIQ",
+     "alt": "Belge Tarama ve PDF",
+     "simge": "pageiq.webp",
+     "aciklama": "Belgeni tara, gölgeyi sil, PDF yap. Hesap yok, bulut yok, filigran yok; belgelerin yalnız telefonunda kalır."
+    },
+    {
+     "paket": "com.ecsoft.garantidolabi",
+     "ad": "Garanti Dolabı",
+     "alt": "Garanti ve Poliçe Takibi",
+     "simge": "garantidolabi.webp",
+     "aciklama": "Fatura, garanti belgesi ve sigorta poliçeni tara, sakla; garanti ya da poliçe bitmeden hatırlatma al. Kayıtların yalnız telefonunda kalır."
     }
    ]
   },
