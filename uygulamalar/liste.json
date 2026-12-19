@@ -76,6 +76,13 @@
      "aciklama": "YDS İngilizceye hazırlık: bütün soru türlerinde zor, Türkçe açıklamalı özgün sorular ve gerçek sınav düzeninde tam denemeler."
     },
     {
+     "paket": "com.ecsoft.ydsalmanca",
+     "ad": "YDS IQ Almanca",
+     "alt": "YDS Almanca 2027",
+     "simge": "ydsde.webp",
+     "aciklama": "YDS Almancaya gerçek sınav düzeninde hazırlan: bütün soru türlerinde Almanca için özgün, Türkçe açıklamalı sorular ve 180 dakikalık tam denemeler."
+    },
+    {
      "paket": "com.ecsoft.dgsiq",
      "ad": "DGS IQ",
      "alt": "DGS 2027 Sınava Hazırlık",
