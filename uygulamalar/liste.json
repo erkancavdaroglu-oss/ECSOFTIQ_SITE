@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncelleme": "2026-12-17",
+ "guncelleme": "2026-12-19",
  "gruplar": [
   {
    "ad": "Sınavlara hazırlık",
@@ -67,6 +67,13 @@
      "alt": "KPSS 2027 Sınava Hazırlık",
      "simge": "kpssiq.webp",
      "aciklama": "KPSS lisans (A grubu) hazırlığı: GY-GK ve dokuz alan testinde açıklamalı özgün sorular, ÖSYM düzeninde 120 soruluk oturum denemeleri."
+    },
+    {
+     "paket": "com.ecsoft.ydsiq",
+     "ad": "YDS IQ",
+     "alt": "YDS 2027 Sınava Hazırlık",
+     "simge": "ydsiq.webp",
+     "aciklama": "YDS İngilizceye hazırlık: bütün soru türlerinde zor, Türkçe açıklamalı özgün sorular ve 80 soru / 180 dakikalık YDS denemesi."
     },
     {
      "paket": "com.ecsoft.dgsiq",
