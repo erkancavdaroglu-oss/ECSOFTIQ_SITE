@@ -71,9 +71,9 @@
     {
      "paket": "com.ecsoft.ydsiq",
      "ad": "YDS IQ",
-     "alt": "YDS 2027 Sınava Hazırlık",
+     "alt": "YDS İngilizce 2027 Hazırlık",
      "simge": "ydsiq.webp",
-     "aciklama": "YDS İngilizceye hazırlık: bütün soru türlerinde zor, Türkçe açıklamalı özgün sorular ve 80 soru / 180 dakikalık YDS denemesi."
+     "aciklama": "YDS İngilizceye hazırlık: bütün soru türlerinde zor, Türkçe açıklamalı özgün sorular ve gerçek sınav düzeninde tam denemeler."
     },
     {
      "paket": "com.ecsoft.dgsiq",
