@@ -83,6 +83,13 @@
      "aciklama": "YDS Almancaya gerçek sınav düzeninde hazırlan: bütün soru türlerinde Almanca için özgün, Türkçe açıklamalı sorular ve 180 dakikalık tam denemeler."
     },
     {
+     "paket": "com.ecsoft.ydsfransizca",
+     "ad": "YDS IQ Fransızca",
+     "alt": "YDS Fransızca 2027",
+     "simge": "ydsfr.webp",
+     "aciklama": "YDS Fransızcaya gerçek sınav düzeninde hazırlan: bütün soru türlerinde Fransızca için özgün, Türkçe açıklamalı sorular ve 180 dakikalık tam denemeler."
+    },
+    {
      "paket": "com.ecsoft.dgsiq",
      "ad": "DGS IQ",
      "alt": "DGS 2027 Sınava Hazırlık",
