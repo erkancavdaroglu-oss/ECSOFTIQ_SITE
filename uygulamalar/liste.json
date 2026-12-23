@@ -8,14 +8,14 @@
     {
      "paket": "com.ecsoft.ehliyetiq",
      "ad": "EhliyetIQ",
-     "alt": "Ehliyet Sınavı 2026",
+     "alt": "Ehliyet Sınavı 2027",
      "simge": "ehliyetiq.webp",
      "aciklama": "Ehliyet e-Sınavına gerçek sınav düzeninde hazırlan: 5.114 açıklamalı soru, 50 soru / 45 dakikalık prova, sesli cep kitabı ve trafik işaretleri."
     },
     {
      "paket": "com.ecsoft.srciq",
      "ad": "SRC IQ",
-     "alt": "SRC Sınavı 2026",
+     "alt": "SRC Sınavı 2027",
      "simge": "srciq.webp",
      "aciklama": "SRC1'den SRC5'e (ADR) beş belge tek uygulamada: 2.250 açıklamalı soru, birebir sınav provası ve 12 dersin konu anlatımı."
     },
@@ -29,7 +29,7 @@
     {
      "paket": "com.ecsoft.isgiq",
      "ad": "İSG IQ",
-     "alt": "İş Güvenliği Sınavı",
+     "alt": "İş Güvenliği Sınavı 2027",
      "simge": "isgiq.webp",
      "aciklama": "İş güvenliği uzmanlığı sınavına hazırlık: 5.000 açıklamalı soru, 50 soru / 75 dakikalık gerçek sınav düzeni, sesli ders anlatımı ve 183 bilgi kartı."
     },
@@ -57,7 +57,7 @@
     {
      "paket": "com.ecsoft.sgsiq",
      "ad": "SGS IQ",
-     "alt": "SMMM Staja Giriş Sınavı",
+     "alt": "SMMM Staja Giriş Sınavı 2027",
      "simge": "sgsiq.webp",
      "aciklama": "SMMM Staja Giriş Sınavı'na hazırlık: 16 derste 6.246 açıklamalı soru, 130 soru / 165 dakikalık deneme ve bölüm ağırlıklı puan."
     },
@@ -120,21 +120,21 @@
     {
      "paket": "com.ecsoft.bankaciterfi",
      "ad": "Bankacı Terfi",
-     "alt": "Yükselme Sınavı",
+     "alt": "Terfi Sınavı 2027",
      "simge": "bankaciterfi.webp",
      "aciklama": "Banka görevde yükselme sınavına hazırlık: 11.653 açıklamalı soruluk havuz, 100 soru / 100 dakikalık Genel Sınav ve kişisel sınav koçu."
     },
     {
      "paket": "com.ecsoft.mufettissinavi",
      "ad": "Müfettiş Yardımcılığı Sınavı",
-     "alt": "Banka müfettiş ve kontrolör yardımcılığı",
+     "alt": "Müfettiş Yardımcılığı 2027",
      "simge": "mufettissinavi.webp",
      "aciklama": "12.000'den fazla açıklamalı soru, 140 soru / 210 dakikalık Genel Deneme, barajlara göre sonuç ve mülakat hazırlığı."
     },
     {
      "paket": "com.ecsoft.bankalaragiris",
      "ad": "Banka Giriş IQ",
-     "alt": "Banka giriş sınavları",
+     "alt": "Banka Giriş Sınavları 2027",
      "simge": "bankalaragiris.webp",
      "aciklama": "Servis görevlisi, memur ve uzman yardımcılığı sınavları: 9 sınav profili, 3.382 açıklamalı soru, ilan formatında tam sınav."
     }
@@ -238,6 +238,13 @@
      "alt": "Belge Tarama ve PDF",
      "simge": "pageiq.webp",
      "aciklama": "Belgeni tara, gölgeyi sil, PDF yap. Hesap yok, bulut yok, filigran yok; belgelerin yalnız telefonunda kalır."
+    },
+    {
+     "paket": "com.ecsoft.kolajiq",
+     "ad": "Kolaj IQ",
+     "alt": "Fotoğraf Birleştirme",
+     "simge": "kolajiq.webp",
+     "aciklama": "Fotoğraflarını tek karede birleştir: 615 hazır düzen, serbest kolaj, yazı ve çıkartma. Reklam ve filigran yok; fotoğrafların telefonundan çıkmaz."
     },
     {
      "paket": "com.ecsoft.garantidolabi",
