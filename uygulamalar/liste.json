@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncelleme": "2026-12-19",
+ "guncelleme": "2026-12-23",
  "gruplar": [
   {
    "ad": "Sınavlara hazırlık",
@@ -45,7 +45,7 @@
      "ad": "TUS IQ",
      "alt": "TUS 2027 Sınavı Hazırlık",
      "simge": "tusiq.webp",
-     "aciklama": "Tıpta Uzmanlık Sınavı'na hazırlık: 11 derste 2.850 açıklamalı soru, 400 görselli soru ve 100 soru / 135 dakikalık TUS denemesi."
+     "aciklama": "Tıpta Uzmanlık Sınavı'na hazırlık: 11 derste 7.500 açıklamalı soru, 400 görselli soru ve 100 soru / 135 dakikalık TUS denemesi."
     },
     {
      "paket": "com.ecsoft.segemiq",
