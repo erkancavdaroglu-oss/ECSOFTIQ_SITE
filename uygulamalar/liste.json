@@ -122,14 +122,14 @@
      "ad": "Bankacı Terfi",
      "alt": "Terfi Sınavı 2027",
      "simge": "bankaciterfi.webp",
-     "aciklama": "Banka görevde yükselme sınavına hazırlık: 11.653 açıklamalı soruluk havuz, 100 soru / 100 dakikalık Genel Sınav ve kişisel sınav koçu."
+     "aciklama": "Banka görevde yükselme sınavına hazırlık: 17.000'den fazla açıklamalı soru, 100 soru / 100 dakikalık Genel Sınav ve kişisel sınav koçu."
     },
     {
      "paket": "com.ecsoft.mufettissinavi",
      "ad": "Müfettiş Yardımcılığı Sınavı",
      "alt": "Müfettiş Yardımcılığı 2027",
      "simge": "mufettissinavi.webp",
-     "aciklama": "12.000'den fazla açıklamalı soru, 140 soru / 210 dakikalık Genel Deneme, barajlara göre sonuç ve mülakat hazırlığı."
+     "aciklama": "15.000'den fazla açıklamalı soru, 140 soru / 210 dakikalık Genel Deneme, barajlara göre sonuç ve mülakat hazırlığı."
     },
     {
      "paket": "com.ecsoft.bankalaragiris",
