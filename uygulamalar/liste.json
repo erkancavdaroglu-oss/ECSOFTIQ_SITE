@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncelleme": "2026-12-23",
+ "guncelleme": "2026-12-25",
  "gruplar": [
   {
    "ad": "Sınavlara hazırlık",
@@ -234,10 +234,10 @@
     },
     {
      "paket": "com.ecsoft.pageiq",
-     "ad": "PageIQ",
-     "alt": "Belge Tarama ve PDF",
+     "ad": "Belge Tarama",
+     "alt": "PDF Tarayıcı",
      "simge": "pageiq.webp",
-     "aciklama": "Belgeni tara, gölgeyi sil, PDF yap. Hesap yok, bulut yok, filigran yok; belgelerin yalnız telefonunda kalır."
+     "aciklama": "Belgeni tara, netleştir, PDF yap. Hesap yok, bulut yok, filigran yok; belgelerin yalnız telefonunda kalır."
     },
     {
      "paket": "com.ecsoft.kolajiq",
