@@ -29,3 +29,9 @@
 /eksperiq/veri/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600
+
+# Geçici: bankaciterfi.com dosyalarının Cloudflare paneline aktarımı (yükleme bitince klasör silinir)
+/yukleme-cf/*
+  Access-Control-Allow-Origin: https://dash.cloudflare.com
+  Cache-Control: no-store
+  X-Robots-Tag: noindex
