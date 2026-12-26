@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ecsoftiq.com/</loc><lastmod>2026-12-23</lastmod><priority>1.0</priority></url>
-  <url><loc>https://ecsoftiq.com/spl-iq/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ecsoftiq.com/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
+  <url><loc>https://ecsoftiq.com/spl-iq/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://ecsoftiq.com/ehliyetiq/gizlilik</loc><lastmod>2026-11-05</lastmod><priority>0.3</priority></url>
   <url><loc>https://ecsoftiq.com/src-iq/gizlilik</loc><lastmod>2026-11-05</lastmod><priority>0.3</priority></url>
   <url><loc>https://ecsoftiq.com/yesil-isik/gizlilik</loc><lastmod>2026-11-05</lastmod><priority>0.3</priority></url>
@@ -42,4 +42,13 @@
   <url><loc>https://ecsoftiq.com/aqua-iq/gizlilik</loc><lastmod>2026-12-01</lastmod><priority>0.3</priority></url>
   <url><loc>https://ecsoftiq.com/kolajiq/gizlilik</loc><lastmod>2026-12-19</lastmod><priority>0.3</priority></url>
   <url><loc>https://ecsoftiq.com/video-duzenleme/gizlilik</loc><lastmod>2026-12-22</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/lgs-iq/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/isg-iq/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/bilanco-denetim/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/vakitiq/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/iqtesti/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/baloniq/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/kostebekavi/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/neo-blocks/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ecsoftiq.com/prizma-vadisi/gizlilik</loc><lastmod>2026-12-26</lastmod><priority>0.3</priority></url>
 </urlset>

@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncelleme": "2026-12-25",
+ "guncelleme": "2026-12-26",
  "gruplar": [
   {
    "ad": "Sınavlara hazırlık",
@@ -31,7 +31,7 @@
      "ad": "İSG IQ",
      "alt": "İş Güvenliği Sınavı 2027",
      "simge": "isgiq.webp",
-     "aciklama": "İş güvenliği uzmanlığı sınavına hazırlık: 5.000 açıklamalı soru, 50 soru / 75 dakikalık gerçek sınav düzeni, sesli ders anlatımı ve 183 bilgi kartı."
+     "aciklama": "İş güvenliği uzmanlığı sınavına hazırlık: 6.900'den fazla açıklamalı soru, 50 soru / 75 dakikalık gerçek sınav düzeni, sesli ders anlatımı ve 183 bilgi kartı."
     },
     {
      "paket": "com.ecsoft.oggiq",
@@ -52,7 +52,7 @@
      "ad": "SEGEM IQ",
      "alt": "SEGEM TPYS Sigorta Sınavı 2027",
      "simge": "segemiq.webp",
-     "aciklama": "Sigorta acenteleri teknik personel sınavına hazırlık: 7 derste 3.879 açıklamalı soru, 50 soru / 60 dakikalık deneme ve 60 puan barajı."
+     "aciklama": "Sigorta acenteleri teknik personel sınavına hazırlık: 4.479 açıklamalı soru, 105 derslik konu anlatımı ve 50 soru / 60 dakikalık deneme."
     },
     {
      "paket": "com.ecsoft.sgsiq",
@@ -64,7 +64,7 @@
     {
      "paket": "com.ecsoft.kpssiq",
      "ad": "KPSS IQ",
-     "alt": "KPSS 2027 Sınava Hazırlık",
+     "alt": "2027 Sınava Hazırlık",
      "simge": "kpssiq.webp",
      "aciklama": "KPSS lisans (A grubu) hazırlığı: GY-GK ve dokuz alan testinde açıklamalı özgün sorular, ÖSYM düzeninde 120 soruluk oturum denemeleri."
     },
@@ -115,14 +115,14 @@
      "ad": "LGS IQ",
      "alt": "LGS Hazırlık 2027",
      "simge": "lgsiq.webp",
-     "aciklama": "Altı derste 8.475 açıklamalı soru, LGS düzeninde sözel ve sayısal denemeler, net hesabı ve kişisel çalışma koçu."
+     "aciklama": "Altı derste 92 konu anlatımı ve 8.475 açıklamalı soru, LGS düzeninde sözel ve sayısal denemeler, net hesabı ve kişisel çalışma koçu."
     },
     {
      "paket": "com.ecsoft.bankaciterfi",
      "ad": "Bankacı Terfi",
      "alt": "Terfi Sınavı 2027",
      "simge": "bankaciterfi.webp",
-     "aciklama": "Banka görevde yükselme sınavına hazırlık: 17.000'den fazla açıklamalı soru, 100 soru / 100 dakikalık Genel Sınav ve kişisel sınav koçu."
+     "aciklama": "Banka görevde yükselme sınavına hazırlık: 17.500'den fazla açıklamalı soru, 100 soru / 100 dakikalık Genel Sınav ve kişisel sınav koçu."
     },
     {
      "paket": "com.ecsoft.mufettissinavi",
@@ -136,7 +136,7 @@
      "ad": "Banka Giriş IQ",
      "alt": "Banka Giriş Sınavları 2027",
      "simge": "bankalaragiris.webp",
-     "aciklama": "Servis görevlisi, memur ve uzman yardımcılığı sınavları: 9 sınav profili, 3.382 açıklamalı soru, ilan formatında tam sınav."
+     "aciklama": "Servis görevlisi, memur ve uzman yardımcılığı sınavları: 9 sınav profili, 3.373 açıklamalı soru, ilan formatında tam sınav."
     }
    ]
   },
