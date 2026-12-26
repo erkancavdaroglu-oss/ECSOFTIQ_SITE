@@ -192,7 +192,25 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 .reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
 .reveal.in{opacity:1;transform:none}
 
+/* yeni uygulama duyurusu (sayfanın en üstü) */
+.duyuru{padding-top:26px}
+.duyuru-ic{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:20px 24px;border-radius:24px;background:#FFB224;color:#15161a}
+.duyuru-ic>img{width:84px;height:84px;border-radius:20px}
+.duyuru h2{font-size:clamp(1.35rem,2.6vw,1.8rem);line-height:1.15}
+.duyuru p{margin-top:6px;font-size:.98rem;line-height:1.5;color:#2b2413;max-width:62ch}
+.duyuru .btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.btn-koyu{background:#15161a;color:#fff}
+.btn-koyu:hover{transform:translateY(-2px)}
+.btn-cizgi{border-color:rgba(21,22,26,.45);color:#15161a}
+.btn-cizgi:hover{border-color:#15161a}
+[data-yayin="acik"]{display:none!important}
+.yayinda [data-yayin="acik"]{display:inline-flex!important}
+.yayinda p[data-yayin="acik"]{display:block!important}
+.yayinda [data-yayin="bekle"]{display:none!important}
+
 @media(max-width:980px){
+  .duyuru-ic{grid-template-columns:auto 1fr}
+  .duyuru .btns{grid-column:1/-1;justify-content:flex-start}
   .hero{grid-template-columns:1fr;padding-top:56px;text-align:center}
   .hero p{margin:0 auto}.cta,.stats{justify-content:center}
   .phone-stage{height:500px}
@@ -202,12 +220,18 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
   .about{grid-template-columns:1fr}
 }
 @media(max-width:720px){
+  .duyuru{padding-top:16px}
+  .duyuru-ic{padding:18px;gap:14px 16px}
+  .duyuru-ic>img{width:64px;height:64px;border-radius:16px}
+  .duyuru p{grid-column:1/-1}
+  .duyuru .btns .btn{flex:1 1 100%}
   .links{display:none}.menu-btn{display:block}
   header.open .links{display:flex;position:absolute;top:70px;left:0;right:0;flex-direction:column;gap:0;background:#08112a;border-bottom:1px solid var(--line)}
   header.open .links a{padding:16px 20px;border-top:1px solid var(--line)}
   .nav .btn-primary{display:none}
   .why{grid-template-columns:1fr}
   .prod{padding:22px 18px}
+  .ribbon{top:-10px;right:16px}
   .contact{padding:36px 20px}
   section{padding:60px 0}
   .phone-stage{height:430px}
@@ -244,6 +268,21 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
 </header>
 
 <main>
+<div class="wrap duyuru" id="yeni" data-uygulama="com.ecsoft.videoduzenleme">
+  <div class="duyuru-ic">
+    <img src="img/icon-videoduzenleme.webp" alt="Video Düzenleme simgesi" width="84" height="84">
+    <div>
+      <h2>Video Düzenleme: Kes Birleştir</h2>
+      <p data-yayin="bekle">Reklam filminde gördüğünüz uygulama. Google Play'de çok yakında: Google'ın yayın onayını bekliyoruz. Onay geldiği an indirme düğmesi burada açılır.</p>
+      <p data-yayin="acik">Reklam filminde gördüğünüz uygulama Google Play'de. Aşağıdaki düğme sizi doğrudan Google Play sayfasına götürür.</p>
+    </div>
+    <div class="btns">
+      <a data-yayin="acik" class="btn btn-koyu" href="https://play.google.com/store/apps/details?id=com.ecsoft.videoduzenleme" target="_blank" rel="noopener"><svg class="gp" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.6v16.8L19.5 12z" fill="currentColor"/></svg>Google Play'den İndir</a>
+      <a data-yayin="bekle" class="btn btn-koyu" href="https://www.instagram.com/ec_softiq/" target="_blank" rel="noopener">Instagram'dan haber al</a>
+      <a class="btn btn-cizgi" href="#videoduzenleme">Uygulamayı incele</a>
+    </div>
+  </div>
+</div>
 <div class="wrap hero">
   <div>
     <span class="pill"><i></i> Daha iyi bir gelecek için teknoloji</span>
@@ -294,6 +333,29 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
     </div>
 
     <div class="products">
+
+      <!-- Video Düzenleme -->
+      <article class="prod wide reveal" data-c="gunluk" id="videoduzenleme" data-uygulama="com.ecsoft.videoduzenleme">
+        <span class="ribbon">YENİ</span>
+        <div>
+          <div class="prod-head">
+            <img class="app-icon" src="img/icon-videoduzenleme.webp" alt="Video Düzenleme simgesi">
+            <div><h3>Video Düzenleme</h3><div class="tag">Kes, birleştir, müzik ve alt yazı ekle</div></div>
+          </div>
+          <p>Telefonundaki videoları ve fotoğrafları <b style="color:var(--text)">kes, birleştir</b>; üzerine müzik, yazı ve kendi sesini ekle, bitmiş videoyu galerine kaydet. Konuşma kendiliğinden alt yazıya dönüşür, söylenen sözcük vurgulanır. Menüler baştan sona Türkçe, hesap açmak yok; videoların telefonunda kalır.</p>
+          <ul class="feats"><li>Kesme ve birleştirme</li><li>71 geçiş efekti</li><li>Kendiliğinden alt yazı</li><li>Müzik ve ses kaydı</li><li>Hızlandırma ve ağır çekim</li><li>Çıkartma, emoji, mozaik</li><li>Filtre ve hazır temalar</li><li>Dikey, yatay ve kare</li></ul>
+          <p class="note">Ücretsizdir ve reklam gösterir; ücretsiz sürümde videolar 3 dakikaya kadar ve Full HD kaydedilir, köşede küçük bir yazı bulunur. Tek seferlik Pro reklamı, yazıyı ve süre sınırını kaldırır; bütün geçişleri, temaları ve 4K kaydı açar. Kendiliğinden alt yazı, telefondaki konuşma tanıma hizmetini kullanır. Android 8.0 ve üzeri.</p>
+          <div class="prod-foot"><span class="status" data-yayin="bekle"><i></i>Google Play'de çok yakında</span><span class="status" data-yayin="acik" style="color:#34d399"><i style="background:#34d399"></i>Google Play · Android</span><a class="store" href="video-duzenleme/gizlilik.html">Gizlilik politikası</a></div>
+          <div class="cta" style="margin-top:16px">
+            <a data-yayin="acik" class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ecsoft.videoduzenleme" target="_blank" rel="noopener"><svg class="gp" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.6v16.8L19.5 12z" fill="currentColor"/></svg>Google Play'den İndir</a>
+            <a data-yayin="bekle" class="btn btn-ghost" href="https://www.instagram.com/ec_softiq/" target="_blank" rel="noopener">Instagram'dan haber al</a>
+          </div>
+        </div>
+        <div class="shots">
+          <div class="phone"><img src="img/ss-videoduzenleme-1.webp" alt="Video Düzenleme düzenleme ekranı" loading="lazy"></div>
+          <div class="phone"><img src="img/ss-videoduzenleme-2.webp" alt="Video Düzenleme alt yazı ekranı" loading="lazy"></div>
+        </div>
+      </article>
 
       <!-- EhliyetIQ -->
       <article class="prod wide reveal" data-c="ehliyet">
@@ -1276,6 +1338,7 @@ footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-s
         <a href="coruma-dair/gizlilik.html">Çorum’a Dair</a> ·
         <a href="pageiq/gizlilik.html">Belge Tarama</a> ·
         <a href="kolajiq/gizlilik.html">Kolaj IQ</a> ·
+        <a href="video-duzenleme/gizlilik.html">Video Düzenleme</a> ·
         <a href="garanti-dolabi/gizlilik.html">Garanti Dolabı</a> ·
         <a href="ogg-iq/gizlilik.html">ÖGG IQ</a> ·
         <a href="tus-iq/gizlilik.html">TUS IQ</a> ·
@@ -1338,6 +1401,12 @@ const hdr=document.querySelector("header");
 document.getElementById("menuBtn").onclick=()=>hdr.classList.toggle("open");
 document.querySelectorAll("#links a").forEach(a=>a.onclick=()=>hdr.classList.remove("open"));
 
+// yeni uygulama: Google Play'de yayına girince indirme düğmesi kendiliğinden açılır
+const yeniler=[...document.querySelectorAll("[data-uygulama]")];
+[...new Set(yeniler.map(e=>e.dataset.uygulama))].forEach(id=>fetch("/api/yayinda?id="+id).then(r=>r.json()).then(v=>{
+  if(v.yayinda===true)yeniler.filter(e=>e.dataset.uygulama===id).forEach(e=>e.classList.add("yayinda"));
+}).catch(()=>{}));
+
 // kategori filtresi
 document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{
   document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));
@@ -1359,7 +1428,7 @@ document.querySelectorAll(".series[data-group]").forEach(s=>{
 });
 
 // galeri
-const G=[["ehliyetiq","EhliyetIQ"],["ydsiq","YDS IQ"],["ydsde","YDS IQ Almanca"],["ydsfr","YDS IQ Fransızca"],["kpssiq","KPSS IQ"],["dgsiq","DGS IQ"],["alesiq","ALES IQ"],["sgkiq","SGK IQ"],["oggiq","ÖGG IQ"],["karboniq","KarbonIQ"],["tusiq","TUS IQ"],["sgsiq","SGS IQ"],["aquaiq","AquaIQ"],["segemiq","SEGEM IQ"],["mufettis","Müfettiş Yardımcılığı Sınavı"],["tabata","Antrenman Zamanlayıcı: Tabata"],["srciq","SRC IQ"],["bankagiris","Banka Giriş IQ"],["yesilisik","Yeşil Işık"],["spl1","SPL IQ · Düzey 1"],["finansalterimler","Finansal Terimler ve Borsa"],["bankaciterfi","Bankacı Terfi"],["hesaplamalar","Hesaplamalar"],["spl2","SPL IQ · Düzey 2"],["borsaokulu","Borsa Okulu"],["futbolcu","Futbolcu Antrenman Takip"],["notdefterim","Not Defterim"],["ftizleme","Futbolcu Takip"],["splgd","SPL IQ · Gayrimenkul"],["finyoniq","FINYONIQ"]];
+const G=[["videoduzenleme","Video Düzenleme"],["ehliyetiq","EhliyetIQ"],["ydsiq","YDS IQ"],["ydsde","YDS IQ Almanca"],["ydsfr","YDS IQ Fransızca"],["kpssiq","KPSS IQ"],["dgsiq","DGS IQ"],["alesiq","ALES IQ"],["sgkiq","SGK IQ"],["oggiq","ÖGG IQ"],["karboniq","KarbonIQ"],["tusiq","TUS IQ"],["sgsiq","SGS IQ"],["aquaiq","AquaIQ"],["segemiq","SEGEM IQ"],["mufettis","Müfettiş Yardımcılığı Sınavı"],["tabata","Antrenman Zamanlayıcı: Tabata"],["srciq","SRC IQ"],["bankagiris","Banka Giriş IQ"],["yesilisik","Yeşil Işık"],["spl1","SPL IQ · Düzey 1"],["finansalterimler","Finansal Terimler ve Borsa"],["bankaciterfi","Bankacı Terfi"],["hesaplamalar","Hesaplamalar"],["spl2","SPL IQ · Düzey 2"],["borsaokulu","Borsa Okulu"],["futbolcu","Futbolcu Antrenman Takip"],["notdefterim","Not Defterim"],["ftizleme","Futbolcu Takip"],["splgd","SPL IQ · Gayrimenkul"],["finyoniq","FINYONIQ"]];
 document.getElementById("gallery").innerHTML=G.map(([k,n])=>`<figure><div class="phone"><img src="img/ss-${k}-1.webp" alt="${n} ekranı" loading="lazy" onerror="this.closest('figure').remove()"></div><figcaption>${n}</figcaption></figure>`).join("");
 
 // büyütme
