@@ -1,7 +1,7 @@
 // Yeni bir uygulamanın Google Play'de açılıp açılmadığını söyler: /api/yayinda?id=com.ecsoft.videoduzenleme
 // Ana sayfadaki "yakında" kartı buna sorar; Google onay verince indirme düğmesi kendiliğinden açılır.
 // Uygulama yayına girip kart kalıcı olarak düzeltildikten sonra İZİNLİ listesinden çıkarılabilir.
-const IZINLI = ["com.ecsoft.videoduzenleme"];
+const IZINLI = ["com.ecsoft.videoduzenleme", "com.ecsoft.kolajiq"]; // kolajiq yayında: denetimin çalıştığını sınamak için
 
 export async function onRequestGet({ request, waitUntil }) {
   const id = new URL(request.url).searchParams.get("id") || "";
