@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://bankaciterfi.com/sitemap.xml
