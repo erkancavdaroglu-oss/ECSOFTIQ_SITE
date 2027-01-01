@@ -1,6 +1,6 @@
 {
  "v": 1,
- "guncelleme": "2026-12-26",
+ "guncelleme": "2027-01-01",
  "gruplar": [
   {
    "ad": "Sınavlara hazırlık",
@@ -204,6 +204,13 @@
   {
    "ad": "Günlük hayat",
    "uygulamalar": [
+    {
+     "paket": "com.ecsoft.videoduzenleme",
+     "ad": "Video Düzenleme",
+     "alt": "Kes Birleştir",
+     "simge": "videoduzenleme.webp",
+     "aciklama": "Videolarını kes, birleştir, müzik ve kendi sesini ekle: 71 geçiş efekti, kendiliğinden Türkçe alt yazı, filtreler ve hazır temalar."
+    },
     {
      "paket": "com.ecsoft.hesaplamalar",
      "ad": "Hesaplamalar",
